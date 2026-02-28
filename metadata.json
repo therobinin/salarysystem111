@@ -1,0 +1,5 @@
+{
+  "name": "Salary Sheet Maker",
+  "description": "A user-friendly system to manage employees, generate monthly salary sheets, and export them as PDFs.",
+  "requestFramePermissions": []
+}
